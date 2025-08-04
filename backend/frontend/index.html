@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHE Foundation - Intern Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container" id="login-page">
+    <h1>SHE Foundation</h1>
+    <p>Intern Dashboard</p>
+    <input type="text" id="username" placeholder="Enter your name" />
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div class="dashboard-container hidden" id="dashboard">
+    <h2>Welcome, <span id="intern-name"></span> 👋</h2>
+    
+    <div class="card">
+      <h3>Your Referral Code</h3>
+      <p id="referral-code">--</p>
+    </div>
+
+    <div class="card">
+      <h3>Total Donations Raised</h3>
+      <p class="donation">₹<span id="donation-amount">0</span></p>
+    </div>
+
+    <div class="card rewards">
+      <h3>🎁 Rewards Unlocked</h3>
+      <ul>
+        <li>🎖️ ₹5,000 – Bronze Badge</li>
+        <li>🏅 ₹10,000 – Silver Badge</li>
+        <li>🥇 ₹15,000 – Gold Badge</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
